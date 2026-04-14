@@ -4,11 +4,11 @@ const mysql = require("mysql2");
 const app = express();
 
 const db = mysql.createConnection({
-  host: "YOUR_AIVEN_HOST",
-  user: "YOUR_USERNAME",
-  password: "YOUR_PASSWORD",
+  host: "mysql-1a19625-regiepregonerjr-69eb.e.aivencloud.com",
+  user: "avnadmin",
+  password: "<redacted>",
   database: "defaultdb",
-  port: "YOUR_PORT"
+  port: "14269"
 });
 
 app.get("/", (req, res) => {
